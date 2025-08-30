@@ -1,0 +1,2 @@
+# JavaProgramString
+This repository contains my Java practice programs
